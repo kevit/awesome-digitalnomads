@@ -84,6 +84,7 @@ http://www.theoverseasescape.com
 #### Choosing a place
 - [Rating of most friendly cities](http://nomadlist.com)
 - [Check cost of life](http://www.numbeo.com)
+- [China First Day](https://chinafirstday.com/en) - Free interactive first-day China arrival checklist and practical guides covering Alipay/WeChat Pay, connectivity, airport transport, hotels, 12306 trains, and Mandarin phrases.
 
 
 #### Another lists
